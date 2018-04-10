@@ -77,32 +77,34 @@ The data consists of roughly 9 GB of sequence data in fastq-format. This contain
 #### Organization of data
 Each folder contains a README explaining the purpose of the folder.
 
-ga2018
-  |
-  +---README.md
-  |
-  +---/analyses
-  |   |
-  |   +---README.md
-  |
-  +---/code
-  |   |
-  |   +---README.md
-  |
-  +---/data
-  |   |
-  |   +---README.md
-  |   |
-  |   +---/raw_data
-  |       |
-  |       +---README.md
-  |   |
-  |   +---/trimmed_data
-  |       |
-  |       +---README.md
-  |
-  +---/docs
-  |   |
-  |   +---README.md
-  |   |
-  |   +---planning.md
+
+
+`ga2018`
+  `|`
+  `+---README.md`
+  `|`
+  `+---/analyses`
+  `|   |`
+  `|   +---README.md`
+  `|`
+  `+---/code`
+  `|   |`
+  `|   +---README.md`
+  `|`
+  `+---/data`
+  `|   |`
+  `|   +---README.md`
+  `|   |`
+  `|   +---/raw_data`
+  `|       |`
+  `|       +---README.md`
+  `|   |`
+  `|   +---/trimmed_data`
+  `|       |`
+  `|       +---README.md`
+  `|`
+  `+---/docs`
+  `|   |`
+  `|   +---README.md`
+  `|   |`
+  `|   +---planning.md`
