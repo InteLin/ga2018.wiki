@@ -75,5 +75,34 @@ Preliminary spacing of lab sessions tasks.
 The data consists of roughly 9 GB of sequence data in fastq-format. This contains both the raw (RNA) sequence data and trimmed (DNA) data. The DNA data used in this project is 4 out of the 6 samples analysed in the article. The DNA is already trimmed (removed adaptors and low quality data) while the RNA is raw and therefore needs a preprocessing step. Data is stored at UPPMAX (/proj/g2018003/nobackup/private/Thrash_2017/)
 
 #### Organization of data
-Some tree structure?
+Each folder contains a README explaining the purpose of the folder.
 
+ga2018
+  |
+  +---README.md
+  |
+  +---/analyses
+  |   |
+  |   +---README.md
+  |
+  +---/code
+  |   |
+  |   +---README.md
+  |
+  +---/data
+  |   |
+  |   +---README.md
+  |   |
+  |   +---/raw_data
+  |       |
+  |       +---README.md
+  |   |
+  |   +---/trimmed_data
+  |       |
+  |       +---README.md
+  |
+  +---/docs
+  |   |
+  |   +---README.md
+  |   |
+  |   +---planning.md
