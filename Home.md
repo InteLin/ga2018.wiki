@@ -21,7 +21,7 @@ Since this project is based on an already published article the result of the st
 | 1  | Reads quality control  | FastQC  | 15 min  | Should do in real life but here it's already prepared  |
 | 2 | Metagenome assembly   | Megahit   | ~6h   | Use “--kmin-1pass” to reduce memory usage or it will crash in UPPMAX   |
 | 3  | Quality check assembly  | Quast  |   | To get basic statistics of the assembly  |
-| 4  | Mapping of DNA to assembly  | BWA  |   | In order to get coverage information  |
+| 4  | Mapping of DNA to assembly  | BWA  | 4-5h  | In order to get coverage information  |
 | 5 | Binning of assembly   | Metabat   | < 30 min  | -   |
 | 6 | Quality check of assembly and bins   | CheckM (and/or Quast)   | ~2h (45 min)   | You have to install CheckM on your home directory (see Student Manual page 29), Can run Quast in single bins to get statistics about that organism   |
 | 7 | Functional annotation   | Prokka   | ~1h   | -   |
@@ -29,7 +29,7 @@ Since this project is based on an already published article the result of the st
 | 9  | RNA quality control & processing  | FastQC, **Trimmomatic?**  |   | -  |
 | 10  | Evaluation of RNA processing  |   |   | -  |
 | 11  | Mapping RNA to DNA bins  | BWA, Htseq  |   | Need to run Htseq because Deseq2 can't run on output from BWA |
-| 12 | Analyses of activity (expression level) of different bins   | Deseq2 (R library)   |    | -   |
+| 12 | Analyses of activity (expression level) of different bins   | (Deseq2 (R library))   |    | Can't really do differential expression analysis using Deseq, can just kind of look at what is expressed and where.   |
 
 #### Extra analyses:
 The list includes possible extra analyses. Marked ones are considered for extra anlysis.
