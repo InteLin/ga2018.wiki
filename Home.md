@@ -53,7 +53,7 @@ The list includes possible extra analyses. Marked ones are considered for extra 
 Preliminary spacing of lab sessions tasks.
 
 | Date | Step # | Assigmnent | Comment |
-|:----:|:------:|------------|---------|
+|:------:|:------:|------------|---------|
 | 03-28  |  |Planning   | - |
 | 03-29  |  |Planning & setup  | - |
 | 04-10  | 1, 2 | Quality control reads,  Start Metagenome assembly  | - |
@@ -62,9 +62,9 @@ Preliminary spacing of lab sessions tasks.
 | 04-19  | 6 | Functional annotation  | Names will change here (dangerous for mapping)|
 | 04-25  | 10 | **Sanity check**, Mapping RNA | Mapping might take time so moved forward to here |
 | 04-27  | 7, 8 | Start Phylogenetics, RNA processing  | Check quality before and after using FastQC |
-| 05-4  |   | Evaluate phylogenetics  | - |
-| 05-8  | 9  | Evaluation of RNA  | - |
-| 05-9  | 11   | Expression  | - |
+| 05-04  |   | Evaluate phylogenetics  | - |
+| 05-08  | 9  | Evaluation of RNA  | - |
+| 05-09  | 11   | Expression  | - |
 | 05-14  |    | Analyzing results  | - |
 | 05-16  |    | Extra analyses  | - |
 | 05-17  |    | Analyzing results  | - |
