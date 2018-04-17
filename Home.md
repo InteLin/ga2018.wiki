@@ -19,7 +19,7 @@ Since this project is based on an already published article the result of the st
 | Step #| Analysis  | Software  | Time  | Comment   | Script file  |
 |:-----:|-----------|-----------|-------|-----------|--------------|
 | 1  | Reads quality control  | FastQC  | 15 min  | Should do in real life but here it's already prepared  | -   |
-| 2 | Metagenome assembly   | Megahit   | ~6h   | Use “--kmin-1pass” to reduce memory usage or it will crash in UPPMAX   | -   | assemble.sh   |
+| 2 | Metagenome assembly   | Megahit   | ~6h   | Use “--kmin-1pass” to reduce memory usage or it will crash in UPPMAX   | assemble.sh   |
 | 3  | Quality check assembly  | Quast  |   | To get basic statistics of the assembly  | -   |
 | 4  | Mapping of DNA to assembly  | BWA  | 4-5h  | In order to get coverage information  | -   |
 | 5 | Binning of assembly   | Metabat   | < 30 min  | -   | -   |
