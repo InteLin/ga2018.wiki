@@ -28,7 +28,7 @@ Since this project is based on an already published article the result of the st
 | 8 | Basic phylogenetic placement of bins (Taxonomic ID)   | PhyloPhlan   | ~6h   | You have to install Phylophlan in your home in UPPMAX (see Student manual page 31)   |
 | 9  | RNA quality control & processing  | FastQC, Trimmomatic  |   | -  |
 | 10  | Evaluation of RNA processing  |   |   | -  |
-| 11  | Mapping RNA to DNA bins  | BWA, Htseq  |   | Need to run Htseq because Deseq2 can't run on output from BWA |
+| 11  | Mapping RNA to DNA bins  | BWA, (Htseq)  |   | (If I would run Deseq2 I would need to run Htseq because Deseq2 can't run on output from BWA) |
 | 12 | Analyses of activity (expression level) of different bins   | (Deseq2 (R library))   |    | Can't really do differential expression analysis using Deseq, can just kind of look at what is expressed and where.   |
 
 #### Extra analyses:
