@@ -57,7 +57,7 @@ Preliminary spacing of lab sessions tasks.
 | 03-28  |  |Planning   | - |
 | 03-29  |  |Planning & setup  | - |
 | 04-10  | 1, 2 | Quality control reads,  Start Metagenome assembly  | - |
-| 04-12  | 3,4 | Mapping, Binning  | - |
+| 04-12  | 4, 5 | Mapping, Binning  | - |
 | 04-17  | 6 | Quality checking  | - |
 | 04-19  | 7 | Functional annotation  | Names will change here (dangerous for mapping)|
 | 04-25  | 11 | **Sanity check**, Mapping RNA | Mapping might take time so moved forward to here |
