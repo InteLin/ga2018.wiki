@@ -19,10 +19,10 @@ Since this project is based on an already published article the result of the st
 | Step #| Analysis  | Software  | Time  | Comment   | Script file  | Status  |
 |:-----:|-----------|-----------|-------|-----------|--------------|---------|
 | 1  | Reads quality control  | FastQC  | 15 min  | Should do in real life but here it's already prepared  | -   | -   |
-| 2 | Metagenome assembly   | Megahit   | ~6h   | Use “--kmin-1pass” to reduce memory usage or it will crash in UPPMAX   | assemble.sh   | -   |
+| 2 | Metagenome assembly   | Megahit   | ~6h   | Use “--kmin-1pass” to reduce memory usage or it will crash in UPPMAX   | assemble.sh   | Done   |
 | 3  | Quality check assembly  | Quast  |   | To get basic statistics of the assembly  | -   | -   |
-| 4  | Mapping of DNA to assembly  | BWA  | 4-5h  | In order to get coverage information  | map_DNA.sh   | -   |
-| 5 | Binning of assembly   | Metabat   | < 30 min  | -   | -   | -   |
+| 4  | Mapping of DNA to assembly  | BWA  | 4-5h  | In order to get coverage information  | map_DNA.sh   | Done   |
+| 5 | Binning of assembly   | Metabat   | < 30 min  | -   | -   | Done   |
 | 6 | Quality check of assembly and bins   | CheckM (and/or Quast)   | ~2h (45 min)   | You have to install CheckM on your home directory (see Student Manual page 29), Can run Quast in single bins to get statistics about that organism   | -   | -   |
 | 7 | Functional annotation   | Prokka   | ~1h   | -   | -   | -   |
 | 8 | Basic phylogenetic placement of bins (Taxonomic ID)   | PhyloPhlan   | ~6h   | You have to install Phylophlan in your home in UPPMAX (see Student manual page 31)   | -   | -   |
