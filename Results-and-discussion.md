@@ -11,7 +11,7 @@ Further insight into the quality of the assembly comes in when looking at the qu
 DNA mapping was done with bwa in order to get information about the coverage of the reads to the assembly. It turn out that the coverage was only about 54%. This is a rather low figure but it may be the result of only using two samples and therefore not having enough data to get proper coverage of the entire assembly. 
 
 ### Binning
-The dividing of the genome into different bins is done in order to split the assembly of the entire metageome into the different organisms present in the samples. This was done using Metabat and utilized the coverage information from the DNA mapping to improve the quality of the bins. The binning resulted in 44 bins and their quality was checked using CheckM.  CheckM gives a rough idea about what the organism each bin might be, the completeness and contamination of the bins and more. 
+The dividing of the genome into different bins is done in order to split the assembly of the entire metageome into the different organisms present in the samples. This was done using Metabat and utilized the coverage information from the DNA mapping to improve the quality of the bins. The binning resulted in 44 bins and their quality was checked using CheckM.  CheckM gives a rough idea about what the organism each bin might be, the completeness and contamination of the bins and more. The top 5 complete bins can be seen in the table below.
 
 |  Bin Id      |      Marker lineage     |       # genomes |  # markers |  # marker sets  |  0   |  1  |  2  |  3  | 4 |  5+  | Completeness |  Contamination |  Strain heterogeneity  |
 |--------------|-------------------------|------------------|------------|----------------|--------|----|------|---|----|-----|--------------|----------------|------------------------|
@@ -20,6 +20,8 @@ The dividing of the genome into different bins is done in order to split the ass
 |  bin.9   |      k__Bacteria (UID1453)      |      901    |     171      |     117    |     9  |  158  | 4  |  0  | 0  | 0   |    93.59     |       2.99    |          25.00  |        
 |  bin.8    |     k__Bacteria (UID2495)      |      2993   |     147      |      91    |     8  |  139 |  0  |  0 |  0  | 0  |     92.31   |         0.00    |           0.00   |       
 |  bin.21    |    k__Bacteria (UID1453)     |       901    |     171     |      117    |     14  | 155 |  2  |  0 |  0  | 0    |   88.89      |      1.28    |           0.00    |      
+
+With several bins having completeness over 90% it gives some hint towards the assembly being ok. The lower completeness of the other bins could be the result of faulty assembling or binning but here the case of not having enough data from only the two samples that were used has to be taken into account. There may be organisms whose genome wasn't completely covered by the sequencing of the sample and therefore doesn't get a high number on the completeness.
 
 ### Functional annotation
 
