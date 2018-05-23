@@ -24,6 +24,26 @@ The dividing of the genome into different bins is done in order to split the ass
 With several bins having completeness over 90% it gives some hint towards the assembly being ok. The lower completeness of the other bins could be the result of faulty assembling or binning but here the case of not having enough data from only the two samples that were used has to be taken into account. There may be organisms whose genome wasn't completely covered by the sequencing of the sample and therefore doesn't get a high number on the completeness.
 
 ### Functional annotation
+For the functional annotation the bins were split into archaeal (8) and bacterial (36) based on the result from CheckM. A quick search for unique archaeal genes [showed](http://www.pnas.org/content/105/48/18942) that there are some genes involved in cell division that are unique for archaea. Looking at the archaea and serching the functional annotations of the bins for 'cdv' resulted in two hits; bin.10: cdvB2, product=Cell division protein B2 and bin.32: cdvC, product=Cell division protein C. A similar search in the bacterial bins resulted in no hits. This gives some indication that the functional annotations has worked. 
+
+Had a hard time finding examples of genes that would be specialized for bacteria/archaea living in areas with low dissolved oxygen. Something that they do mention in the article is that they find expression of genes connected to nitrate reduction. A search for 'nitrate reduction' in the bacterial functional annotation resulted in two hits (fnr_1 & fnr_2). Both of these were in the same bin though (bin.6).
 
 ### Phylogenetics
+
+The result of the phylogenetics were assigned species to the different bins. These were split into high, medium and low confidence. The high confidence assignments can be seen in the table below.
+
+| Bin ID   | Result   |
+|----------|--------------------------------------------------------------------------------|
+| bin.42.fa   |    d__Archaea.p__Crenarchaeota.c__Thaumarchaeota.o__?.f__?.g__?.s__?.t__? |
+| bin.33.fa   | d__Bacteria.p__Planctomycetes.c__Planctomycetacia.o__Pirellulales.f__Pirellulaceae.g__?.s__?.t__?| 
+| bin.14.fa   |    d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__?.f__?.g__?.s__?.t__? |
+| bin.15.fa   |    d__Bacteria.p__Planctomycetes.c__Planctomycetacia.o__Pirellulales.f__Pirellulaceae.g__?.s__?.t__? |
+| bin.5.fa    |   d__Bacteria.p__Planctomycetes.c__Planctomycetacia.o__Planctomycetales.f__Planctomycetaceae.g__Planctomyces.s__?.t__? |
+| bin.10.fa    |   d__Archaea.p__Crenarchaeota.c__Thaumarchaeota.o__Nitrosopumilales.f__Nitrosopumilaceae.g__?.s__?.t__? |
+| bin.32.fa    |   d__Archaea.p__Crenarchaeota.c__Thaumarchaeota.o__Nitrosopumilales.f__Nitrosopumilaceae.g__?.s__?.t__? |
+| bin.20.fa    |   d__Bacteria.p__Planctomycetes.c__Planctomycetacia.o__Pirellulales.f__Pirellulaceae.g__?.s__?.t__? |
+| bin.37.fa    |   d__Bacteria.p__Planctomycetes.c__Planctomycetacia.o__Pirellulales.f__Pirellulaceae.g__?.s__?.t__? |
+| bin.26.fa    |   d__Bacteria.p__Cyanobacteria.c__Synechococcophycidae.o__Synechococcales.f__Synechococcaceae.g__?.s__?.t__? |
+| bin.6.fa     |   d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__?.f__?.g__?.s__?.t__? |
+| bin.4.fa     |   d__Archaea.p__Crenarchaeota.c__Thaumarchaeota.o__Nitrosopumilales.f__Nitrosopumilaceae.g__?.s__?.t__? |
 
