@@ -16,13 +16,10 @@ The dividing of the genome into different bins is done in order to split the ass
 |  Bin Id      |      Marker lineage     |       # genomes |  # markers |  # marker sets  |  0   |  1  |  2  |  3  | 4 |  5+  | Completeness |  Contamination |  Strain heterogeneity  |
 |--------------|-------------------------|------------------|------------|----------------|--------|----|------|---|----|-----|--------------|----------------|------------------------|
 |  bin.6   | c__Gammaproteobacteria (UID4274)  |    112      |   577    |       287       |  24  | 550  | 3  |  0 |  0 |  0 |      98.77 |           0.59   |            0.00 |         
-  bin.15        k__Bacteria (UID2565)            2921        142            87         4    136   2    0   0   0       96.48            1.44              100.00         
-  bin.9         k__Bacteria (UID1453)            901         171           117         9    158   4    0   0   0       93.59            2.99              25.00          
-  bin.8         k__Bacteria (UID2495)            2993        147            91         8    139   0    0   0   0       92.31            0.00               0.00          
-  bin.21        k__Bacteria (UID1453)            901         171           117         14   155   2    0   0   0       88.89            1.28               0.00          
-  bin.27        k__Bacteria (UID3187)            2258        188           117         16   168   4    0   0   0       88.79            2.56               0.00          
-  bin.24         k__Bacteria (UID203)            5449        104            58         9     65   29   1   0   0       87.07           20.77              93.75          
-  bin.18        k__Bacteria (UID2495)            2993        147            91         32   114   1    0   0   0       79.27            0.10               0.00          
+|  bin.15   |     k__Bacteria (UID2565)      |      2921    |    142     |       87    |     4  |  136 |  2  |  0 |  0  | 0    |   96.48   |         1.44    |          100.00 |        
+|  bin.9   |      k__Bacteria (UID1453)      |      901    |     171      |     117    |     9  |  158  | 4  |  0  | 0  | 0   |    93.59     |       2.99    |          25.00  |        
+|  bin.8    |     k__Bacteria (UID2495)      |      2993   |     147      |      91    |     8  |  139 |  0  |  0 |  0  | 0  |     92.31   |         0.00    |           0.00   |       
+|  bin.21    |    k__Bacteria (UID1453)     |       901    |     171     |      117    |     14  | 155 |  2  |  0 |  0  | 0    |   88.89      |      1.28    |           0.00    |      
 
 ### Functional annotation
 
