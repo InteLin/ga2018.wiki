@@ -1,10 +1,28 @@
 # Results and discussion
 
 ### Assembly
+For checking the quality of the assembly Quast (MetaQuast) was used. When first looking at the results it doesn't look promising since only a fraction of the contigs align to the references. The thing about metagenomics and this case in particular is that it's often hard to know what references to use and even so, they might not be available in databases. In this case MetaQuast looked for references automatically and I noticed that several of the genomes it tried to get couldn't be located. Since this paper also works with such a rarely studied environment it's also possible that the references for the present bacteria isn't available  in the searched database.  
+
+Looking instead at some of the more basic stats acquired from MetaQuast shows that the assembly has 195 836 contigs, the largest one being 232 515 bases. It also shows that there are 135 542 477 contigs longer than 1000 bases. This does give some indication that the assembly isn't totally garbage. 
+
+Further insight into the quality of the assembly comes in when looking at the quality of the bins. Since the bins are created from the assembly this can also give some indication on whether the assembly has been good or not. 
 
 ### DNA mapping
+DNA mapping was done with bwa in order to get information about the coverage of the reads to the assembly. It turn out that the coverage was only about 54%. This is a rather low figure but it may be the result of only using two samples and therefore not having enough data to get proper coverage of the entire assembly. 
 
 ### Binning
+The dividing of the genome into different bins is done in order to split the assembly of the entire metageome into the different organisms present in the samples. This was done using Metabat and utilized the coverage information from the DNA mapping to improve the quality of the bins. The binning resulted in 44 bins and their quality was checked using CheckM.  CheckM gives a rough idea about what the organism each bin might be, the completeness and contamination of the bins and more. 
+
+|  Bin Id      |      Marker lineage     |       # genomes |  # markers |  # marker sets  |  0   |  1  |  2  |  3  | 4 |  5+  | Completeness |  Contamination |  Strain heterogeneity  |
+|--------------|-------------------------|------------------|------------|----------------|--------|----|------|---|----|-----|--------------|----------------|------------------------|
+|  bin.6   | c__Gammaproteobacteria (UID4274)  |    112      |   577    |       287       |  24  | 550  | 3  |  0 |  0 |  0 |      98.77 |           0.59   |            0.00 |         
+  bin.15        k__Bacteria (UID2565)            2921        142            87         4    136   2    0   0   0       96.48            1.44              100.00         
+  bin.9         k__Bacteria (UID1453)            901         171           117         9    158   4    0   0   0       93.59            2.99              25.00          
+  bin.8         k__Bacteria (UID2495)            2993        147            91         8    139   0    0   0   0       92.31            0.00               0.00          
+  bin.21        k__Bacteria (UID1453)            901         171           117         14   155   2    0   0   0       88.89            1.28               0.00          
+  bin.27        k__Bacteria (UID3187)            2258        188           117         16   168   4    0   0   0       88.79            2.56               0.00          
+  bin.24         k__Bacteria (UID203)            5449        104            58         9     65   29   1   0   0       87.07           20.77              93.75          
+  bin.18        k__Bacteria (UID2495)            2993        147            91         32   114   1    0   0   0       79.27            0.10               0.00          
 
 ### Functional annotation
 
