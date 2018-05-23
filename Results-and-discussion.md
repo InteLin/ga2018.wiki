@@ -47,3 +47,4 @@ The result of the phylogenetics were assigned species to the different bins. The
 | bin.6.fa     |   d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__?.f__?.g__?.s__?.t__? |
 | bin.4.fa     |   d__Archaea.p__Crenarchaeota.c__Thaumarchaeota.o__Nitrosopumilales.f__Nitrosopumilaceae.g__?.s__?.t__? |
 
+There is some difference between how specific the assignment is, some are only as specific as the order while others to genus. None of them seem to go all the way down to species though.
