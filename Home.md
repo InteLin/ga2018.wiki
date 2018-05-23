@@ -1,4 +1,4 @@
-# Genome analysis VT18 Project
+# Genome Analysis VT18 Project
 ### By Hampus Olin
 
 This project aims to analyse some of the data from the paper _Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”, Thrash et al 2017._ 
